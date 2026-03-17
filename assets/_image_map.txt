@@ -1,0 +1,149 @@
+01-AgentCore-runtime/01-hosting-agent/01-strands-with-bedrock-model/images/architecture_local.png -> runtime_hosting_agent_strands_with_bedrock_model_architecture_local.png
+01-AgentCore-runtime/01-hosting-agent/01-strands-with-bedrock-model/images/architecture_runtime.png -> runtime_hosting_agent_strands_with_bedrock_model_architecture_runtime.png
+01-AgentCore-runtime/01-hosting-agent/01-strands-with-bedrock-model/images/configure.png -> runtime_hosting_agent_strands_with_bedrock_model_configure.png
+01-AgentCore-runtime/01-hosting-agent/01-strands-with-bedrock-model/images/invoke.png -> runtime_hosting_agent_strands_with_bedrock_model_invoke.png
+01-AgentCore-runtime/01-hosting-agent/01-strands-with-bedrock-model/images/launch.png -> runtime_hosting_agent_strands_with_bedrock_model_launch.png
+01-AgentCore-runtime/02-hosting-MCP-server/images/configure.png -> runtime_hosting_MCP_server_configure.png
+01-AgentCore-runtime/02-hosting-MCP-server/images/hosting_mcp_server.png -> runtime_hosting_MCP_server_hosting_mcp_server.png
+01-AgentCore-runtime/02-hosting-MCP-server/images/invoke.png -> runtime_hosting_MCP_server_invoke.png
+01-AgentCore-runtime/02-hosting-MCP-server/images/launch.png -> runtime_hosting_MCP_server_launch.png
+01-AgentCore-runtime/03-advanced-concepts/01-streaming-agent-response/images/architecture_local.png -> runtime_advanced_concepts_streaming_agent_response_architecture_local.png
+01-AgentCore-runtime/03-advanced-concepts/01-streaming-agent-response/images/architecture_runtime.png -> runtime_advanced_concepts_streaming_agent_response_architecture_runtime.png
+01-AgentCore-runtime/03-advanced-concepts/01-streaming-agent-response/images/configure.png -> runtime_advanced_concepts_streaming_agent_response_configure.png
+01-AgentCore-runtime/03-advanced-concepts/01-streaming-agent-response/images/invoke.png -> runtime_advanced_concepts_streaming_agent_response_invoke.png
+01-AgentCore-runtime/03-advanced-concepts/01-streaming-agent-response/images/launch.png -> runtime_advanced_concepts_streaming_agent_response_launch.png
+01-AgentCore-runtime/03-advanced-concepts/02-understanding-runtime-context/images/architecture_local.png -> runtime_advanced_concepts_understanding_runtime_context_architecture_local.png
+01-AgentCore-runtime/03-advanced-concepts/02-understanding-runtime-context/images/architecture_runtime.png -> runtime_advanced_concepts_understanding_runtime_context_architecture_runtime.png
+01-AgentCore-runtime/03-advanced-concepts/02-understanding-runtime-context/images/configure.png -> runtime_advanced_concepts_understanding_runtime_context_configure.png
+01-AgentCore-runtime/03-advanced-concepts/02-understanding-runtime-context/images/invoke.png -> runtime_advanced_concepts_understanding_runtime_context_invoke.png
+01-AgentCore-runtime/03-advanced-concepts/02-understanding-runtime-context/images/launch.png -> runtime_advanced_concepts_understanding_runtime_context_launch.png
+02-AgentCore-gateway/01-transform-lambda-into-mcp-tools/images/lambda-context-object.png -> gateway_transform_lambda_into_mcp_tools_lambda_context_object.png
+02-AgentCore-gateway/01-transform-lambda-into-mcp-tools/images/lambda-gw-iam-inbound.png -> gateway_transform_lambda_into_mcp_tools_lambda_gw_iam_inbound.png
+02-AgentCore-gateway/01-transform-lambda-into-mcp-tools/images/lambda-iam-gateway.png -> gateway_transform_lambda_into_mcp_tools_lambda_iam_gateway.png
+02-AgentCore-gateway/01-transform-lambda-into-mcp-tools/images/strands-iam-lamda-gw.png -> gateway_transform_lambda_into_mcp_tools_strands_iam_lamda_gw.png
+02-AgentCore-gateway/01-transform-lambda-into-mcp-tools/images/strands-lambda-gateway.png -> gateway_transform_lambda_into_mcp_tools_strands_lambda_gateway.png
+02-AgentCore-gateway/02-transform-apis-into-mcp-tools/01-transform-openapi-into-mcp-tools/images/openapi-gateway-apikey.png -> gateway_transform_apis_into_mcp_tools_transform_openapi_into_mcp_tools_openapi_gateway_apikey.png
+02-AgentCore-gateway/02-transform-apis-into-mcp-tools/01-transform-openapi-into-mcp-tools/images/openapis-oauth-gateway.png -> gateway_transform_apis_into_mcp_tools_transform_openapi_into_mcp_tools_openapis_oauth_gateway.png
+02-AgentCore-gateway/02-transform-apis-into-mcp-tools/02-transform-smithyapis-into-mcp-tools/images/smithy-apis-gateway.png -> gateway_transform_apis_into_mcp_tools_transform_smithyapis_into_mcp_tools_smithy_apis_gateway.png
+02-AgentCore-gateway/03-search-tools/images/gateway_how_does_it_work.png -> gateway_search_tools_gateway_how_does_it_work.png
+02-AgentCore-gateway/03-search-tools/images/gateway_secure_access.png -> gateway_search_tools_gateway_secure_access.png
+02-AgentCore-gateway/03-search-tools/images/gateway_tool_search.png -> gateway_search_tools_gateway_tool_search.png
+02-AgentCore-gateway/03-search-tools/images/gw-arch-overview.png -> gateway_search_tools_gw_arch_overview.png
+02-AgentCore-gateway/03-search-tools/images/mcp_inspector.png -> gateway_search_tools_mcp_inspector.png
+03-AgentCore-identity/03-Inbound Auth example/images/architecture_local.png -> identity_Inbound_Auth_example_architecture_local.png
+03-AgentCore-identity/03-Inbound Auth example/images/architecture_runtime.png -> identity_Inbound_Auth_example_architecture_runtime.png
+03-AgentCore-identity/03-Inbound Auth example/images/configure.png -> identity_Inbound_Auth_example_configure.png
+03-AgentCore-identity/03-Inbound Auth example/images/inbound_auth.png -> identity_Inbound_Auth_example_inbound_auth.png
+03-AgentCore-identity/03-Inbound Auth example/images/inbound_auth_cognito.png -> identity_Inbound_Auth_example_inbound_auth_cognito.png
+03-AgentCore-identity/03-Inbound Auth example/images/invoke.png -> identity_Inbound_Auth_example_invoke.png
+03-AgentCore-identity/03-Inbound Auth example/images/launch.png -> identity_Inbound_Auth_example_launch.png
+03-AgentCore-identity/04-Outbound Auth example/images/architecture_local.png -> identity_Outbound_Auth_example_architecture_local.png
+03-AgentCore-identity/04-Outbound Auth example/images/configure.png -> identity_Outbound_Auth_example_configure.png
+03-AgentCore-identity/04-Outbound Auth example/images/invoke.png -> identity_Outbound_Auth_example_invoke.png
+03-AgentCore-identity/04-Outbound Auth example/images/launch.png -> identity_Outbound_Auth_example_launch.png
+03-AgentCore-identity/04-Outbound Auth example/images/outbound_auth.png -> identity_Outbound_Auth_example_outbound_auth.png
+03-AgentCore-identity/04-Outbound Auth example/images/outbound_auth_api.png -> identity_Outbound_Auth_example_outbound_auth_api.png
+03-AgentCore-identity/05-Outbound_Auth_3lo/images/architecture_local.png -> identity_Outbound_Auth_3lo_architecture_local.png
+03-AgentCore-identity/05-Outbound_Auth_3lo/images/configure.png -> identity_Outbound_Auth_3lo_configure.png
+03-AgentCore-identity/05-Outbound_Auth_3lo/images/identity-session-binding.png -> identity_Outbound_Auth_3lo_identity_session_binding.png
+03-AgentCore-identity/05-Outbound_Auth_3lo/images/invoke.png -> identity_Outbound_Auth_3lo_invoke.png
+03-AgentCore-identity/05-Outbound_Auth_3lo/images/launch.png -> identity_Outbound_Auth_3lo_launch.png
+03-AgentCore-identity/05-Outbound_Auth_3lo/images/outbound_auth.png -> identity_Outbound_Auth_3lo_outbound_auth.png
+03-AgentCore-identity/05-Outbound_Auth_3lo/images/outbound_auth_3lo.png -> identity_Outbound_Auth_3lo_outbound_auth_3lo.png
+03-AgentCore-identity/06-Outbound_Auth_Github/images/configure.png -> identity_Outbound_Auth_Github_configure.png
+03-AgentCore-identity/06-Outbound_Auth_Github/images/github_details.png -> identity_Outbound_Auth_Github_github_details.png
+03-AgentCore-identity/06-Outbound_Auth_Github/images/identity-session-binding.png -> identity_Outbound_Auth_Github_identity_session_binding.png
+03-AgentCore-identity/06-Outbound_Auth_Github/images/invoke.png -> identity_Outbound_Auth_Github_invoke.png
+03-AgentCore-identity/06-Outbound_Auth_Github/images/launch.png -> identity_Outbound_Auth_Github_launch.png
+03-AgentCore-identity/06-Outbound_Auth_Github/images/outbound_auth.png -> identity_Outbound_Auth_Github_outbound_auth.png
+03-AgentCore-identity/06-Outbound_Auth_Github/images/outbound_auth_3lo.png -> identity_Outbound_Auth_Github_outbound_auth_3lo.png
+04-AgentCore-memory/01-short-term-memory/01-single-agent/with-strands-agent/architecture.png -> memory_short_term_memory_single_agent_with_strands_agent_architecture.png
+04-AgentCore-memory/02-long-term-memory/01-single-agent/using-langgraph-agent-hooks/custom-user-preferences/architecture.png -> memory_long_term_memory_single_agent_using_langgraph_agent_hooks_custom_user_preferences_architecture.png
+04-AgentCore-memory/02-long-term-memory/01-single-agent/using-langgraph-agent-hooks/episodic-memory/architecture_episodic.png -> memory_long_term_memory_single_agent_using_langgraph_agent_hooks_episodic_memory_architecture_episodic.png
+04-AgentCore-memory/02-long-term-memory/01-single-agent/using-llamaindex-agent-memory-tool/LlamaIndex-AgentCore-LTM-Arch.png -> memory_long_term_memory_single_agent_using_llamaindex_agent_memory_tool_LlamaIndex_AgentCore_LTM_Arch.png
+04-AgentCore-memory/02-long-term-memory/01-single-agent/using-strands-agent-hooks/customer-support/architecture.png -> memory_long_term_memory_single_agent_using_strands_agent_hooks_customer_support_architecture.png
+04-AgentCore-memory/02-long-term-memory/01-single-agent/using-strands-agent-hooks/meeting-notes-assistant-using-episodic/architecture.png -> memory_long_term_memory_single_agent_using_strands_agent_hooks_meeting_notes_assistant_using_episodic_architecture.png
+04-AgentCore-memory/02-long-term-memory/01-single-agent/using-strands-agent-hooks/simple-math-assistant/architecture.png -> memory_long_term_memory_single_agent_using_strands_agent_hooks_simple_math_assistant_architecture.png
+04-AgentCore-memory/02-long-term-memory/01-single-agent/using-strands-agent-memory-tool/architecture.png -> memory_long_term_memory_single_agent_using_strands_agent_memory_tool_architecture.png
+04-AgentCore-memory/02-long-term-memory/01-single-agent/using-strands-agent-memory-tool/debugging-agent/episodic_memory.png -> memory_long_term_memory_single_agent_using_strands_agent_memory_tool_debugging_agent_episodic_memory.png
+04-AgentCore-memory/02-long-term-memory/02-multi-agent/with-strands-agent/healthcare-assistant-using-episodic/architecture.png -> memory_long_term_memory_multi_agent_with_strands_agent_healthcare_assistant_using_episodic_architecture.png
+04-AgentCore-memory/02-long-term-memory/02-multi-agent/with-strands-agent/travel-booking-agent/architecture.png -> memory_long_term_memory_multi_agent_with_strands_agent_travel_booking_agent_architecture.png
+05-AgentCore-tools/01-Agent-Core-code-interpreter/03-advanced-data-analysis-with-agent-using-code-interpreter/code-interpreter.png -> tools_code_interpreter_advanced_data_analysis_with_agent_using_code_interpreter_code_interpreter.png
+05-AgentCore-tools/02-Agent-Core-browser-tool/01-browser-with-NovaAct/images/browser-tool.png -> tools_browser_tool_browser_with_NovaAct_browser_tool.png
+05-AgentCore-tools/02-Agent-Core-browser-tool/02-browser-with-browserUse/images/browser-tool.png -> tools_browser_tool_browser_with_browserUse_browser_tool.png
+05-AgentCore-tools/02-Agent-Core-browser-tool/03-browser-observability/images/browser_recording_1.png -> tools_browser_tool_browser_observability_browser_recording_1.png
+05-AgentCore-tools/02-Agent-Core-browser-tool/06-Web-Bot-Auth-Signing/images/Architecture.png -> tools_browser_tool_Web_Bot_Auth_Signing_Architecture.png
+05-AgentCore-tools/02-Agent-Core-browser-tool/07-connecting-public-browser-from-private-vpc/architecture-browser.png -> tools_browser_tool_connecting_public_browser_from_private_vpc_architecture_browser.png
+05-AgentCore-tools/02-Agent-Core-browser-tool/08-Interacting-with-vpc-based-browser-from-vpc/Architecture-vpc-browser.png -> tools_browser_tool_Interacting_with_vpc_based_browser_from_vpc_Architecture_vpc_browser.png
+05-AgentCore-tools/02-Agent-Core-browser-tool/09-browser-with-domain-filtering/img/cfn-output.png -> tools_browser_tool_browser_with_domain_filtering_cfn_output.png
+05-AgentCore-tools/02-Agent-Core-browser-tool/10-browser-with-profile/img/cfn_outputs.png -> tools_browser_tool_browser_with_profile_cfn_outputs.png
+05-AgentCore-tools/02-Agent-Core-browser-tool/10-browser-with-profile/sample-ecommerce/images/tshirt-1-thumb.png -> tools_browser_tool_browser_with_profile_sample_ecommerce_tshirt_1_thumb.png
+05-AgentCore-tools/02-Agent-Core-browser-tool/10-browser-with-profile/sample-ecommerce/images/tshirt-1.png -> tools_browser_tool_browser_with_profile_sample_ecommerce_tshirt_1.png
+05-AgentCore-tools/02-Agent-Core-browser-tool/10-browser-with-profile/sample-ecommerce/images/tshirt-2-thumb.png -> tools_browser_tool_browser_with_profile_sample_ecommerce_tshirt_2_thumb.png
+05-AgentCore-tools/02-Agent-Core-browser-tool/10-browser-with-profile/sample-ecommerce/images/tshirt-2.png -> tools_browser_tool_browser_with_profile_sample_ecommerce_tshirt_2.png
+05-AgentCore-tools/02-Agent-Core-browser-tool/10-browser-with-profile/sample-ecommerce/images/tshirt-3-thumb.png -> tools_browser_tool_browser_with_profile_sample_ecommerce_tshirt_3_thumb.png
+05-AgentCore-tools/02-Agent-Core-browser-tool/10-browser-with-profile/sample-ecommerce/images/tshirt-3.png -> tools_browser_tool_browser_with_profile_sample_ecommerce_tshirt_3.png
+05-AgentCore-tools/02-Agent-Core-browser-tool/10-browser-with-profile/sample-ecommerce/images/tshirt-4-thumb.png -> tools_browser_tool_browser_with_profile_sample_ecommerce_tshirt_4_thumb.png
+05-AgentCore-tools/02-Agent-Core-browser-tool/10-browser-with-profile/sample-ecommerce/images/tshirt-4.png -> tools_browser_tool_browser_with_profile_sample_ecommerce_tshirt_4.png
+05-AgentCore-tools/02-Agent-Core-browser-tool/10-browser-with-profile/sample-ecommerce/images/tshirt-5-thumb.png -> tools_browser_tool_browser_with_profile_sample_ecommerce_tshirt_5_thumb.png
+05-AgentCore-tools/02-Agent-Core-browser-tool/10-browser-with-profile/sample-ecommerce/images/tshirt-5.png -> tools_browser_tool_browser_with_profile_sample_ecommerce_tshirt_5.png
+05-AgentCore-tools/02-Agent-Core-browser-tool/10-browser-with-profile/sample-ecommerce/images/tshirt-6-thumb.png -> tools_browser_tool_browser_with_profile_sample_ecommerce_tshirt_6_thumb.png
+05-AgentCore-tools/02-Agent-Core-browser-tool/10-browser-with-profile/sample-ecommerce/images/tshirt-6.png -> tools_browser_tool_browser_with_profile_sample_ecommerce_tshirt_6.png
+05-AgentCore-tools/02-Agent-Core-browser-tool/12-browser-extensions/extension/hello_extensions.png -> tools_browser_tool_browser_extensions_extension_hello_extensions.png
+05-AgentCore-tools/02-Agent-Core-browser-tool/12-browser-extensions/img/browser_console.png -> tools_browser_tool_browser_extensions_browser_console.png
+05-AgentCore-tools/02-Agent-Core-browser-tool/12-browser-extensions/img/local_extension.png -> tools_browser_tool_browser_extensions_local_extension.png
+05-AgentCore-tools/02-Agent-Core-browser-tool/12-browser-extensions/img/remote_extension.png -> tools_browser_tool_browser_extensions_remote_extension.png
+05-AgentCore-tools/02-Agent-Core-browser-tool/images/browser-tool.png -> tools_browser_tool_browser_tool.png
+06-AgentCore-observability/01-Agentcore-runtime-hosted/CrewAI/images/architecture_runtime.png -> observability_Agentcore_runtime_hosted_CrewAI_architecture_runtime.png
+06-AgentCore-observability/01-Agentcore-runtime-hosted/CrewAI/images/configure.png -> observability_Agentcore_runtime_hosted_CrewAI_configure.png
+06-AgentCore-observability/01-Agentcore-runtime-hosted/CrewAI/images/invoke.png -> observability_Agentcore_runtime_hosted_CrewAI_invoke.png
+06-AgentCore-observability/01-Agentcore-runtime-hosted/CrewAI/images/launch.png -> observability_Agentcore_runtime_hosted_CrewAI_launch.png
+06-AgentCore-observability/01-Agentcore-runtime-hosted/CrewAI/images/span_crew_Ai.png -> observability_Agentcore_runtime_hosted_CrewAI_span_crew_Ai.png
+06-AgentCore-observability/01-Agentcore-runtime-hosted/CrewAI/images/span_details.png -> observability_Agentcore_runtime_hosted_CrewAI_span_details.png
+06-AgentCore-observability/01-Agentcore-runtime-hosted/LlamaIndex/images/llamaindex_configure.png -> observability_Agentcore_runtime_hosted_LlamaIndex_llamaindex_configure.png
+06-AgentCore-observability/01-Agentcore-runtime-hosted/LlamaIndex/images/llamaindex_dashboard_view.png -> observability_Agentcore_runtime_hosted_LlamaIndex_llamaindex_dashboard_view.png
+06-AgentCore-observability/01-Agentcore-runtime-hosted/LlamaIndex/images/llamaindex_enable_tracing.png -> observability_Agentcore_runtime_hosted_LlamaIndex_llamaindex_enable_tracing.png
+06-AgentCore-observability/01-Agentcore-runtime-hosted/LlamaIndex/images/llamaindex_invoke.png -> observability_Agentcore_runtime_hosted_LlamaIndex_llamaindex_invoke.png
+06-AgentCore-observability/01-Agentcore-runtime-hosted/LlamaIndex/images/llamaindex_launch.png -> observability_Agentcore_runtime_hosted_LlamaIndex_llamaindex_launch.png
+06-AgentCore-observability/01-Agentcore-runtime-hosted/LlamaIndex/images/llamaindex_local.png -> observability_Agentcore_runtime_hosted_LlamaIndex_llamaindex_local.png
+06-AgentCore-observability/01-Agentcore-runtime-hosted/LlamaIndex/images/llamaindex_runtime.png -> observability_Agentcore_runtime_hosted_LlamaIndex_llamaindex_runtime.png
+06-AgentCore-observability/01-Agentcore-runtime-hosted/LlamaIndex/images/llamaindex_runtime_metrics_total_view.png -> observability_Agentcore_runtime_hosted_LlamaIndex_llamaindex_runtime_metrics_total_view.png
+06-AgentCore-observability/01-Agentcore-runtime-hosted/LlamaIndex/images/llamaindex_runtime_metrics_view.png -> observability_Agentcore_runtime_hosted_LlamaIndex_llamaindex_runtime_metrics_view.png
+06-AgentCore-observability/01-Agentcore-runtime-hosted/LlamaIndex/images/llamaindex_sessions_view.png -> observability_Agentcore_runtime_hosted_LlamaIndex_llamaindex_sessions_view.png
+06-AgentCore-observability/01-Agentcore-runtime-hosted/LlamaIndex/images/llamaindex_traces_view.png -> observability_Agentcore_runtime_hosted_LlamaIndex_llamaindex_traces_view.png
+06-AgentCore-observability/01-Agentcore-runtime-hosted/Multi-Runtime-multi-agent-strands-langgraph/images/full_trace.png -> observability_Agentcore_runtime_hosted_Multi_Runtime_multi_agent_strands_langgraph_full_trace.png
+06-AgentCore-observability/01-Agentcore-runtime-hosted/Multi-Runtime-multi-agent-strands-langgraph/images/per_agent.png -> observability_Agentcore_runtime_hosted_Multi_Runtime_multi_agent_strands_langgraph_per_agent.png
+06-AgentCore-observability/01-Agentcore-runtime-hosted/Multi-Runtime-multi-agent-strands-langgraph/images/runtime_metrics.png -> observability_Agentcore_runtime_hosted_Multi_Runtime_multi_agent_strands_langgraph_runtime_metrics.png
+06-AgentCore-observability/01-Agentcore-runtime-hosted/Multi-Runtime-multi-agent-strands-langgraph/images/single_runtime.png -> observability_Agentcore_runtime_hosted_Multi_Runtime_multi_agent_strands_langgraph_single_runtime.png
+06-AgentCore-observability/01-Agentcore-runtime-hosted/Multi-Runtime-multi-agent-strands-langgraph/images/vended_logs_trace_runtime.png -> observability_Agentcore_runtime_hosted_Multi_Runtime_multi_agent_strands_langgraph_vended_logs_trace_runtime.png
+06-AgentCore-observability/01-Agentcore-runtime-hosted/Strands Agents/images/architecture_local.png -> observability_Agentcore_runtime_hosted_Strands_Agents_architecture_local.png
+06-AgentCore-observability/01-Agentcore-runtime-hosted/Strands Agents/images/architecture_runtime.png -> observability_Agentcore_runtime_hosted_Strands_Agents_architecture_runtime.png
+06-AgentCore-observability/01-Agentcore-runtime-hosted/Strands Agents/images/configure.png -> observability_Agentcore_runtime_hosted_Strands_Agents_configure.png
+06-AgentCore-observability/01-Agentcore-runtime-hosted/Strands Agents/images/invoke.png -> observability_Agentcore_runtime_hosted_Strands_Agents_invoke.png
+06-AgentCore-observability/01-Agentcore-runtime-hosted/Strands Agents/images/launch.png -> observability_Agentcore_runtime_hosted_Strands_Agents_launch.png
+06-AgentCore-observability/02-Agent-not-hosted-on-runtime/Strands/images/transactional_search.png -> observability_Agent_not_hosted_on_runtime_Strands_transactional_search.png
+06-AgentCore-observability/02-Agent-not-hosted-on-runtime/Strands/images/transactional_search2.png -> observability_Agent_not_hosted_on_runtime_Strands_transactional_search2.png
+06-AgentCore-observability/03-advanced-concepts/02-data-protection/images/agent_response_with_bedrock_guardrails.png -> observability_advanced_concepts_data_protection_agent_response_with_bedrock_guardrails.png
+06-AgentCore-observability/03-advanced-concepts/02-data-protection/images/agent_response_with_data_protection_enabled.png -> observability_advanced_concepts_data_protection_agent_response_with_data_protection_enabled.png
+06-AgentCore-observability/03-advanced-concepts/02-data-protection/images/agent_response_without_data_protection.png -> observability_advanced_concepts_data_protection_agent_response_without_data_protection.png
+06-AgentCore-observability/03-advanced-concepts/02-data-protection/images/agentcore_observability_data_protection_architecture.png -> observability_advanced_concepts_data_protection_agentcore_observability_data_protection_architecture.png
+06-AgentCore-observability/03-advanced-concepts/02-data-protection/images/cloudwatch_logs_after_data_protection_enabled.png -> observability_advanced_concepts_data_protection_cloudwatch_logs_after_data_protection_enabled.png
+06-AgentCore-observability/03-advanced-concepts/02-data-protection/images/logs_with_data_protection_enabled.png -> observability_advanced_concepts_data_protection_logs_with_data_protection_enabled.png
+06-AgentCore-observability/03-advanced-concepts/02-data-protection/images/logs_with_guardrails_no_logs_data_protection.png -> observability_advanced_concepts_data_protection_logs_with_guardrails_no_logs_data_protection.png
+06-AgentCore-observability/03-advanced-concepts/02-data-protection/images/logs_without_data_protection.png -> observability_advanced_concepts_data_protection_logs_without_data_protection.png
+06-AgentCore-observability/03-advanced-concepts/02-data-protection/images/trace_with_bedrock_guardrails.png -> observability_advanced_concepts_data_protection_trace_with_bedrock_guardrails.png
+06-AgentCore-observability/03-advanced-concepts/02-data-protection/images/trace_with_data_protection_enabled.png -> observability_advanced_concepts_data_protection_trace_with_data_protection_enabled.png
+06-AgentCore-observability/03-advanced-concepts/02-data-protection/images/trace_with_guardrails_no_logs_data_protection.png -> observability_advanced_concepts_data_protection_trace_with_guardrails_no_logs_data_protection.png
+06-AgentCore-observability/03-advanced-concepts/02-data-protection/images/trace_without_data_protection.png -> observability_advanced_concepts_data_protection_trace_without_data_protection.png
+07-AgentCore-evaluations/03-advanced/03-groundtruth-evals-agentcore-strandseval/images/evaluation_pipeline.svg -> evaluations_advanced_groundtruth_evals_agentcore_strandseval_evaluation_pipeline.svg
+07-AgentCore-evaluations/03-advanced/03-groundtruth-evals-agentcore-strandseval/images/ground_truth_flow.svg -> evaluations_advanced_groundtruth_evals_agentcore_strandseval_ground_truth_flow.svg
+07-AgentCore-evaluations/03-advanced/03-groundtruth-evals-agentcore-strandseval/images/notebook_workflow.svg -> evaluations_advanced_groundtruth_evals_agentcore_strandseval_notebook_workflow.svg
+07-AgentCore-evaluations/04-using-evaluation-results/assets/architecture.svg -> evaluations_using_evaluation_results_architecture.svg
+07-AgentCore-evaluations/04-using-evaluation-results/assets/improvement_loop.svg -> evaluations_using_evaluation_results_improvement_loop.svg
+07-AgentCore-evaluations/images/agent_architecture.png -> evaluations_agent_architecture.png
+07-AgentCore-evaluations/images/agentcore_interfaces.png -> evaluations_agentcore_interfaces.png
+07-AgentCore-evaluations/images/metrics_per_level.png -> evaluations_metrics_per_level.png
+07-AgentCore-evaluations/images/observability_traces.png -> evaluations_observability_traces.png
+07-AgentCore-evaluations/images/on_demand_evaluations.png -> evaluations_on_demand_evaluations.png
+07-AgentCore-evaluations/images/online_evaluations.png -> evaluations_online_evaluations.png
+07-AgentCore-evaluations/images/online_evaluations_dashboard.png -> evaluations_online_evaluations_dashboard.png
